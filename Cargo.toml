@@ -1,12 +1,12 @@
 [package]
 name = "armature-cli"
-version = "0.10.1"
+version = "0.10.2"
 edition = "2024"
 rust-version = "1.100"
 authors = ["Joseph Quinn <quinn.josephr@proton.me>"]
 license = "Apache-2.0"
-repository = "https://github.com/quinnjr/armature-cli"
-homepage = "https://quinnjr.github.io/armature"
+repository = "https://github.com/armature-framework/armature-cli"
+homepage = "https://armature-framework.github.io/armature"
 description = "CLI tool for Armature framework - scaffolding and development"
 keywords = ["cli", "code-generation", "development", "web-framework"]
 categories = ["command-line-utilities", "development-tools"]
@@ -26,9 +26,9 @@ serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 serde_norway = "0.9.42"
 tokio = { version = "1.53", features = ["rt", "rt-multi-thread", "macros", "sync", "time", "net", "io-util"] }
-notify = "8.2"
-notify-debouncer-mini = "0.7"
-walkdir = "2.5"
+notify = "9.0"
+notify-debouncer-mini = "0.8"
+walkdir = "3.1"
 thiserror = "2.0"
 heck = "0.5"
 handlebars = "6.4"

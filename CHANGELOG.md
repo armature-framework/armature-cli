@@ -9,9 +9,14 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](../CHANGELOG.md).
 
 ## [Unreleased]
 
+## [0.10.2] - 2026-12-29
+
 ### Changed
 
 - `armature dev`: updated `notify` to 9 and `notify-debouncer-mini` to 0.8. When the file watcher backend reports missed events, the server now rebuilds instead of waiting for the next change.
+
+- Updated `walkdir` to 3.1.
+- Links in the help text and in generated projects point to the `armature-framework` organization.
 
 ## [0.10.1] - 2026-12-04
 
